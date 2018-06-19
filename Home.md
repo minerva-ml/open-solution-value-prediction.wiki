@@ -1,1 +1,4 @@
-Welcome to the open-solution-value-prediction wiki!
+## [Home](Home)
+
+## Open Solutions
+- Solution 1: []
