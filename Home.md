@@ -47,7 +47,7 @@
 * fast ica projection
 
 ```yaml
-fast_ica__n_components: 20
+fast_ica__n_components: 15
 ```
 
 * factor analysis
@@ -66,16 +66,16 @@ fast_ica__n_components: 20
 * sparse random projection
 
 ```yaml
-  sparse_random_projection__n_components: 100
+  sparse_random_projection__n_components: 50
 ```
 
 3. Model:
 * lightGBM truncated svd 1.56 CV 
 * lightGBM pca 1.55 CV 
-* lightGBM fast ica  CV 
+* lightGBM fast ica 1.57 CV 
 * lightGBM factor analysis 1.51 CV 
 * lightGBM gaussian random projection  CV 
-* lightGBM sparse random projection  CV 
+* lightGBM sparse random projection  1.47 CV 
 * lightGBM projections  CV 
 * lightGBM raw + projections  CV 
 * lightGBM raw + projections + aggregations CV 
