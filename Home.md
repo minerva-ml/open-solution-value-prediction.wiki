@@ -70,10 +70,10 @@ fast_ica__n_components: 20
 ```
 
 3. Model:
-* lightGBM truncated svd  CV 
-* lightGBM pca  CV 
+* lightGBM truncated svd 1.56 CV 
+* lightGBM pca 1.55 CV 
 * lightGBM fast ica  CV 
-* lightGBM factor analysis  CV 
+* lightGBM factor analysis 1.51 CV 
 * lightGBM gaussian random projection  CV 
 * lightGBM sparse random projection  CV 
 * lightGBM projections  CV 
