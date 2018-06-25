@@ -63,6 +63,8 @@ fast_ica__n_components: 15
   gaussian_projection__eps: 0.1
 ```
 
+**Note** as it turns out the `eps` parameter doesn't matter (tried 0.01,0.1,1.0) with exact same results
+
 * sparse random projection
 
 ```yaml
