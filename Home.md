@@ -59,7 +59,7 @@ fast_ica__n_components: 15
 * gaussian random projection
 
 ```yaml
-  gaussian_random_projection__n_components: 100
+  gaussian_random_projection__n_components: 50
   gaussian_projection__eps: 0.1
 ```
 
