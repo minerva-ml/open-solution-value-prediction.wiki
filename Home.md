@@ -76,7 +76,7 @@ fast_ica__n_components: 15
 * lightGBM pca 1.55 CV 
 * lightGBM fast ica 1.57 CV 
 * lightGBM factor analysis 1.51 CV 
-* lightGBM gaussian random projection  CV 
+* lightGBM gaussian random projection 1.63 CV 
 * lightGBM sparse random projection  1.47 CV 
 * lightGBM projections  CV 
 * lightGBM raw + projections  CV 
