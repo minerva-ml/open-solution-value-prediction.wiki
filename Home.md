@@ -1,4 +1,82 @@
 ## [Home](Home)
 
-## Open Solutions
-- Solution 1: []
+## Write-up
+### Solution 1: 
+1. Preprocessing:
+* drop constant columns
+* drop duplicate columns
+* drop columns where zero over % of time
+2. Feature Extraction:
+* as is
+3. Model:
+* lightGBM raw 1.39 CV 1.43 Public LB
+* zero treated as missing
+
+### Solution 2: 
+1. Preprocessing:
+2. Feature Extraction:
+* is_missing dummy table
+3. Model:
+* lightGBM is_missing 1.6 CV 1.77 Public LB
+
+### Solution 3: 
+1. Preprocessing:
+2. Feature Extraction:
+* row aggregation features mean/max/min//std/count_non_zero/fraction_non_zero
+3. Model:
+* lightGBM agg 1.37 CV 
+* lightGBM raw + agg  1.44 CV 
+
+### Solution 4: 
+1. Preprocessing:
+2. Feature Extraction:
+
+* truncated svd projection 
+
+```yaml
+  truncated_svd__n_components: 50
+  truncated_svd__n_iter: 10
+```
+
+* pca projection
+
+```yaml
+  pca__n_components: 100
+```
+
+* fast ica projection
+
+```yaml
+fast_ica__n_components: 20
+```
+
+* factor analysis
+
+```yaml
+  factor_analysis__n_components: 50
+```
+
+* gaussian random projection
+
+```yaml
+  gaussian_random_projection__n_components: 100
+  gaussian_projection__eps: 0.1
+```
+
+* sparse random projection
+
+```yaml
+  sparse_random_projection__n_components: 100
+```
+
+3. Model:
+* lightGBM truncated svd  CV 
+* lightGBM pca  CV 
+* lightGBM fast ica  CV 
+* lightGBM factor analysis  CV 
+* lightGBM gaussian random projection  CV 
+* lightGBM sparse random projection  CV 
+* lightGBM projections  CV 
+* lightGBM raw + projections  CV 
+* lightGBM raw + projections + aggregations CV 
+
