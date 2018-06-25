@@ -24,7 +24,7 @@
 2. Feature Extraction:
 * row aggregation features mean/max/min//std/count_non_zero/fraction_non_zero
 3. Model:
-* lightGBM agg 1.37 CV 
+* lightGBM agg 1.35 CV 1.48 LB
 * lightGBM raw + agg  1.44 CV 
 
 ### Solution 4: 
