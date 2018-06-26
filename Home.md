@@ -22,7 +22,7 @@ It is implemented in the `src/utils.py`
 * lightGBM raw 1.39 CV 1.43 Public LB
 * zero treated as missing
 
-![](https://gist.githubusercontent.com/jakubczakon/cac72983726a970690ba7c33708e100b/raw/1578b08c464dd3829bb3437e4534ce6d1eafc632/example_output.png)
+![pipeline-solution-1](https://gist.githubusercontent.com/jakubczakon/cac72983726a970690ba7c33708e100b/raw/3d78ce018dd1c22d3eef5a9eac3ec6ad2f6c541f/santander_solution_1_pipeline.png)
 
 ### Solution 2: 
 1. Preprocessing:
@@ -31,6 +31,8 @@ It is implemented in the `src/utils.py`
 3. Model:
 * lightGBM is_missing 1.6 CV 1.77 Public LB
 
+![pipeline-solution-2](https://gist.githubusercontent.com/jakubczakon/cac72983726a970690ba7c33708e100b/raw/3d78ce018dd1c22d3eef5a9eac3ec6ad2f6c541f/santander_solution_2_pipeline.png)
+
 ### Solution 3: 
 1. Preprocessing:
 2. Feature Extraction:
@@ -38,6 +40,8 @@ It is implemented in the `src/utils.py`
 3. Model:
 * lightGBM agg 1.36 CV 1.48 LB
 * lightGBM raw + agg  1.35 CV 1.41 LB 
+
+![pipeline-solution-3](https://gist.githubusercontent.com/jakubczakon/cac72983726a970690ba7c33708e100b/raw/3d78ce018dd1c22d3eef5a9eac3ec6ad2f6c541f/santander_solution_3_pipeline.png)
 
 ### Solution 4: 
 1. Preprocessing:
@@ -97,3 +101,4 @@ fast_ica__n_components: 15
 * lightGBM projections (second best) + aggregations 1.345 CV 
 * lightGBM raw + projections (second best) + aggregations 1.3416 CV 
 
+![pipeline-solution-4](https://gist.githubusercontent.com/jakubczakon/cac72983726a970690ba7c33708e100b/raw/3d78ce018dd1c22d3eef5a9eac3ec6ad2f6c541f/santander_solution_4_pipeline.png)
