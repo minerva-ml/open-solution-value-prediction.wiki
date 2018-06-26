@@ -10,6 +10,7 @@ class KFoldByTargetValue(BaseCrossValidator):
  ...
 ```
 where data is sorted by target value and then observations are put to seperate folds one by one.
+It is implemented in the `src/utils.py`
 
 1. Preprocessing:
 * drop constant columns
