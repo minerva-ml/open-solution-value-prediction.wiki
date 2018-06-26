@@ -22,6 +22,8 @@ It is implemented in the `src/utils.py`
 * lightGBM raw 1.39 CV 1.43 Public LB
 * zero treated as missing
 
+![](https://gist.githubusercontent.com/jakubczakon/cac72983726a970690ba7c33708e100b/raw/1578b08c464dd3829bb3437e4534ce6d1eafc632/example_output.png)
+
 ### Solution 2: 
 1. Preprocessing:
 2. Feature Extraction:
