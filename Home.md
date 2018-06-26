@@ -116,6 +116,6 @@ fast_ica__n_components: 15
 * lightGBM projections second best (sparse random projection) 1.452 CV 
 * lightGBM raw + projections (second best)  1.393 CV 
 * lightGBM projections (second best) + aggregations 1.345 CV 
-* lightGBM raw + projections (second best) + aggregations 1.3416 CV 
+* lightGBM raw + projections (second best) + aggregations 1.3416 CV 1.41 CV
 
 ![pipeline-solution-4](https://gist.githubusercontent.com/jakubczakon/cac72983726a970690ba7c33708e100b/raw/3d78ce018dd1c22d3eef5a9eac3ec6ad2f6c541f/santander_solution_4_pipeline.png)
