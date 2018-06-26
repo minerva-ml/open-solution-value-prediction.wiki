@@ -2,6 +2,15 @@
 
 ## Write-up
 ### Solution 1: 
+Validation:
+5-fold CV with folds generated via custom:
+
+```python
+class KFoldByTargetValue(BaseCrossValidator):
+ ...
+```
+where data is sorted by target value and then observations are put to seperate folds one by one.
+
 1. Preprocessing:
 * drop constant columns
 * drop duplicate columns
@@ -24,8 +33,8 @@
 2. Feature Extraction:
 * row aggregation features mean/max/min//std/count_non_zero/fraction_non_zero
 3. Model:
-* lightGBM agg 1.35 CV 1.48 LB
-* lightGBM raw + agg  1.44 CV 
+* lightGBM agg 1.36 CV 1.48 LB
+* lightGBM raw + agg  1.35 CV 1.41 LB 
 
 ### Solution 4: 
 1. Preprocessing:
@@ -78,7 +87,9 @@ fast_ica__n_components: 15
 * lightGBM factor analysis 1.51 CV 
 * lightGBM gaussian random projection 1.63 CV 
 * lightGBM sparse random projection  1.47 CV 
-* lightGBM projections  CV 
+* lightGBM projections (all) 1.47 CV 
+* lightGBM projections best (sparse random projection + factor analysis + truncated svd + fast-ica) 1.448 CV 
+* lightGBM projections second best (sparse random projection) 1.452 CV 
 * lightGBM raw + projections  CV 
 * lightGBM raw + projections + aggregations CV 
 
