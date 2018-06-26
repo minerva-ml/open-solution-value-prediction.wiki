@@ -114,7 +114,7 @@ fast_ica__n_components: 15
 * lightGBM projections (all) 1.47 CV 
 * lightGBM projections best (sparse random projection + factor analysis + truncated svd + fast-ica) 1.448 CV 
 * lightGBM projections second best (sparse random projection) 1.452 CV 
-* lightGBM raw + projections (second best)  CV 
+* lightGBM raw + projections (second best)  1.393 CV 
 * lightGBM projections (second best) + aggregations 1.345 CV 
 * lightGBM raw + projections (second best) + aggregations 1.3416 CV 
 
