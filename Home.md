@@ -119,3 +119,41 @@ fast_ica__n_components: 15
 * lightGBM raw + projections (second best) + aggregations 1.3416 CV 1.41 CV
 
 ![pipeline-solution-4](https://gist.githubusercontent.com/jakubczakon/cac72983726a970690ba7c33708e100b/raw/3d78ce018dd1c22d3eef5a9eac3ec6ad2f6c541f/santander_solution_4_pipeline.png)
+
+### Solution 4: 
+1. Preprocessing:
+2. Feature Extraction:
+
+* factor analysis
+
+```yaml
+  factor_analysis__n_components: 50
+```
+
+* sparse random projection
+
+```yaml
+  sparse_random_projection__n_components: 50
+```
+* more row-wise aggregations
+
+```python
+def aggregate_row(row):
+    non_zero_values = row.iloc[row.nonzero()]
+    aggs = {'non_zero_mean': non_zero_values.mean(),
+            'non_zero_max': non_zero_values.max(),
+            'non_zero_min': non_zero_values.min(),
+            'non_zero_std': non_zero_values.std(),
+            'non_zero_sum': non_zero_values.sum(),
+            'non_zero_count': non_zero_values.count(),
+            'non_zero_fraction': non_zero_values.count() / row.count()
+            }
+    return pd.Series(aggs)
+```
+
+* **not** using raw features
+
+3. Model:
+* lightGBM new aggregations + projections (second best)  1.33 CV 1.39 LB 
+
+![pipeline-solution-5](https://gist.githubusercontent.com/jakubczakon/cac72983726a970690ba7c33708e100b/raw/33d21b709a703d68b5d31d22db36b716a5b424be/santander_pipeline_5.png)
