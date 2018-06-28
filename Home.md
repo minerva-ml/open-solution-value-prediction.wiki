@@ -157,3 +157,8 @@ def aggregate_row(row):
 * lightGBM new aggregations + projections (second best)  1.33 CV 1.39 LB 
 
 ![pipeline-solution-5](https://gist.githubusercontent.com/jakubczakon/cac72983726a970690ba7c33708e100b/raw/33d21b709a703d68b5d31d22db36b716a5b424be/santander_pipeline_5.png)
+
+# TODO
+
+- [ ] is_missing + aggregations + projections
+- [ ] grid search lgb
