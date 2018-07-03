@@ -1,6 +1,4 @@
-### Solution 4: 
-1. Preprocessing:
-2. Feature Extraction:
+### Feature Extraction
 
 * truncated svd projection 
 
@@ -42,7 +40,7 @@ fast_ica__n_components: 15
   sparse_random_projection__n_components: 50
 ```
 
-3. Model:
+### Model and results
 * lightGBM truncated svd 1.56 CV 
 * lightGBM pca 1.55 CV 
 * lightGBM fast ica 1.57 CV 
@@ -56,4 +54,5 @@ fast_ica__n_components: 15
 * lightGBM projections (second best) + aggregations 1.345 CV 
 * lightGBM raw + projections (second best) + aggregations 1.3416 CV 1.41 CV
 
+### Pipeline diagram
 ![pipeline-solution-4](https://gist.githubusercontent.com/jakubczakon/cac72983726a970690ba7c33708e100b/raw/3d78ce018dd1c22d3eef5a9eac3ec6ad2f6c541f/santander_solution_4_pipeline.png)
