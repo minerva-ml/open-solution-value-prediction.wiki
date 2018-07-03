@@ -158,7 +158,8 @@ def aggregate_row(row):
 
 ![pipeline-solution-5](https://gist.githubusercontent.com/jakubczakon/cac72983726a970690ba7c33708e100b/raw/33d21b709a703d68b5d31d22db36b716a5b424be/santander_pipeline_5.png)
 
-### Solution 6: 
+### Solution 6:
+#### solution-3 git tag
 1. Preprocessing:
 2. Feature Extraction:
   
