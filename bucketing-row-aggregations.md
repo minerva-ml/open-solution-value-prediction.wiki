@@ -1,22 +1,5 @@
-# Our best solution (as of July 3rd, 2018)
-
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | <img src="https://gist.githubusercontent.com/kamil-kaczmarek/b3b939797fb39752c45fdadfedba3ed9/raw/3d5cbf4df22cbac3a4669a23b60b00e549988261/solution-6.png" alt="solution-6 diagram" width="500"/>  |
-
-## Pipeline diagram
-
-<img src="https://gist.githubusercontent.com/kamil-kaczmarek/b3b939797fb39752c45fdadfedba3ed9/raw/3d5cbf4df22cbac3a4669a23b60b00e549988261/solution-6.png" alt="solution-6 diagram" width="200"/>
-
-
-
-### Solution 6:
-#### solution-3 git tag
-1. Preprocessing:
-2. Feature Extraction:
-  
-  * added more aggregations
+### Feature Extraction:
+* added more aggregations implemented here: [feature_extraction.py#L111](https://github.com/neptune-ml/open-solution-value-prediction/blob/solution-3/src/feature_extraction.py#L111).
 ```
         aggs = {'non_zero_mean': non_zero_values.mean(),
                 'non_zero_std': non_zero_values.std(),
@@ -79,3 +62,6 @@
 * lightGBM new aggregations + projections (second best)  1.333 CV 1.38 LB 
 
 ![pipeline-solution-6](https://gist.githubusercontent.com/jakubczakon/cac72983726a970690ba7c33708e100b/raw/8949a5020ffcf1399ce078d6f7d33c48505960b0/santander_pipeline_6.png)
+
+### Pipeline diagram
+<img src="https://gist.githubusercontent.com/kamil-kaczmarek/b3b939797fb39752c45fdadfedba3ed9/raw/3d5cbf4df22cbac3a4669a23b60b00e549988261/solution-6.png" alt="solution-6 diagram" width="500"/>
