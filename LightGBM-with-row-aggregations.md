@@ -1,3 +1,4 @@
+# dromedary camel :dromedary_camel:
 ### Features
 Recipe for row aggregations is simple: take single row from the dataset and calculate several summary statistics of that row, for example: mean, max, min, std, count_non_zero, fraction_non_zero. These aggregations are implemented in the [feature_extraction.py:L111](https://github.com/neptune-ml/open-solution-value-prediction/blob/solution-3/src/feature_extraction.py#L111).
 
