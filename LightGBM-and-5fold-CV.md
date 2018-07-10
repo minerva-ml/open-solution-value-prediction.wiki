@@ -1,3 +1,4 @@
+# honey bee :honeybee:
 ### Validation:
 5-fold CV with folds generated via custom implementation, where data is sorted by target value and then observations are put to the separate folds one by one. It is implemented in the [utils.py:L111](https://github.com/neptune-ml/open-solution-value-prediction/blob/solution-2/src/utils.py#L111)
 
